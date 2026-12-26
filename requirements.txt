@@ -1,0 +1,17 @@
+# Local environment for PdM_LLM_Stage2.ipynb (Part A, CPU).
+# ML library versions are pinned to those reported by Balcioglu (2026, p.75) for replication fidelity.
+scikit-learn==1.8.0
+xgboost==3.4.1
+lightgbm==4.7.0
+imbalanced-learn==0.14.2
+shap==0.52.0
+scipy
+pandas
+numpy
+matplotlib
+joblib
+jsonschema
+# notebook execution
+ipykernel
+nbformat
+nbclient
